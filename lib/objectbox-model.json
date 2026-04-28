@@ -1,0 +1,134 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:8599911533873313253",
+      "lastPropertyId": "4:6391388821800779805",
+      "name": "AiMemory",
+      "properties": [
+        {
+          "id": "1:2054758567268758785",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6582663346059280034",
+          "name": "key",
+          "type": 9
+        },
+        {
+          "id": "3:2894674383500737243",
+          "name": "valueJson",
+          "type": 9
+        },
+        {
+          "id": "4:6391388821800779805",
+          "name": "updatedAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:3625695963429780713",
+      "lastPropertyId": "4:4095981089657074601",
+      "name": "ChatMessage",
+      "properties": [
+        {
+          "id": "1:5192422356597101874",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6528611206500842645",
+          "name": "role",
+          "type": 9
+        },
+        {
+          "id": "3:5936872051582943915",
+          "name": "text",
+          "type": 9
+        },
+        {
+          "id": "4:4095981089657074601",
+          "name": "createdAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:4962603651867765565",
+      "lastPropertyId": "3:8651429537260512407",
+      "name": "EmbeddingEntity",
+      "properties": [
+        {
+          "id": "1:6983586601559612515",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:2359414099577416039",
+          "name": "vectorJson",
+          "type": 9
+        },
+        {
+          "id": "3:8651429537260512407",
+          "name": "metadata",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:4127649180624408517",
+      "lastPropertyId": "5:3732373824731013982",
+      "name": "MemoryVector",
+      "properties": [
+        {
+          "id": "1:8042686455171783303",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6417945540834592854",
+          "name": "text",
+          "type": 9
+        },
+        {
+          "id": "3:5586802725360084970",
+          "name": "embedding",
+          "type": 28
+        },
+        {
+          "id": "4:3654701583140985340",
+          "name": "conversationId",
+          "type": 9
+        },
+        {
+          "id": "5:3732373824731013982",
+          "name": "timestamp",
+          "type": 10
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "4:4127649180624408517",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
